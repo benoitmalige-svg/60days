@@ -65,6 +65,23 @@
     .mod h3{font-size:16px;font-weight:500;letter-spacing:-.015em;margin:0 0 4px}
     .mod p{font-size:14px;line-height:1.5;color:#555;margin:0}
 
+    /* Inside the course */
+    .inside{grid-column:1/-1;margin-top:40px}
+    .inside .head{display:flex;justify-content:space-between;gap:12px;color:#777;border-top:1px solid #191919;padding-top:10px;margin-bottom:14px}
+    .gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:end}
+    .gal figure{margin:0}
+    .gal img{display:block;width:100%;height:auto}
+    .gal figcaption{margin-top:7px;color:#777}
+    .gal .wide{grid-column:span 6}
+    .gal .wide img{border-radius:6px;aspect-ratio:2.08/1;object-fit:cover}
+    .gal .doc{grid-column:span 6}
+    .gal .doc img{border:1px solid #D8D6D1;box-shadow:0 1px 0 #D8D6D1,0 10px 24px -14px rgba(0,0,0,.25)}
+    .gal .ph{grid-column:span 3}
+    .gal .ph .frame{position:relative;background:#000;border-radius:26px;padding:12px 8px 18px;box-shadow:0 10px 24px -14px rgba(0,0,0,.35)}
+    .gal .ph img{border-radius:14px 14px 0 0}
+    .gal .ph .frame::after{content:"";position:absolute;left:8px;right:8px;bottom:18px;height:28%;background:linear-gradient(to bottom,rgba(0,0,0,0),#000)}
+    @media(max-width:700px){.inside .head span:last-child{display:none}.gal .wide,.gal .doc{grid-column:1/-1}.gal .ph{grid-column:span 6}}
+
     /* Journal diagram */
     .journal{margin:28px 0 8px;border:1px solid #D8D6D1;background:#fff}
     .journal .head{display:flex;justify-content:space-between;padding:8px 11px;border-bottom:1px solid #D8D6D1;color:#777}
@@ -182,6 +199,16 @@
         <div class="mod"><span class="n mono">04</span><div><h3>The Mechanics of Identity Reconstruction</h3><p>Understand the relationship between time, memory, behavior and identity. Learn the complete daily writing protocol and how to translate an imagined future into present action.</p></div></div>
         <div class="mod"><span class="n mono">05</span><div><h3>Independent Implementation</h3><p>Transition from studying the methodology to practicing it independently.</p></div></div>
         <div class="mod"><span class="n mono">06</span><div><h3>The Identity Atlas</h3><p>Use your historical conversations with artificial intelligence to examine your behavioral patterns, personality, linguistic habits and the evolution of your thinking.</p></div></div>
+      </div>
+    </div>
+    <div class="inside">
+      <div class="head mono"><span>Inside the course</span><span>Video lessons · Written lessons · Printable documents</span></div>
+      <div class="gal">
+        <figure class="wide"><img src="img/lesson-video.webp" alt="Benoit recording a lesson video" width="1400" height="682" loading="lazy"><figcaption class="mono">Where your identity comes from</figcaption></figure>
+        <figure class="wide"><img src="img/lesson-slide.webp" alt="Lesson slide: The Double Entry Protocol, killing linear time" width="1400" height="655" loading="lazy"><figcaption class="mono">Killing the illusion of linear time</figcaption></figure>
+        <figure class="doc"><img src="img/contract.webp" alt="The first page of The Second Life Contract" width="1000" height="733" loading="lazy"><figcaption class="mono">The Second Life Contract · printed, signed, kept</figcaption></figure>
+        <figure class="ph"><div class="frame"><img src="img/phone-identity.webp" alt="A lesson on a phone: Understanding where your identity comes from" width="600" height="906" loading="lazy"></div><figcaption class="mono">On your phone</figcaption></figure>
+        <figure class="ph"><div class="frame"><img src="img/phone-atlas.webp" alt="A lesson on a phone: Let's duplicate your brain" width="600" height="906" loading="lazy"></div><figcaption class="mono">The Identity Atlas</figcaption></figure>
       </div>
     </div>
   </section>
