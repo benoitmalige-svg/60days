@@ -1,1372 +1,316 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-      <script type="text/javascript">
-                (function(c,l,a,r,i,t,y){
-                              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-                              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-                              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-                })(window, document, "clarity", "script", "xcudcxad3b");
-      </script>
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "xcudcxad3b");
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>60 Days — The Second Life Protocol</title>
-  <meta name="description"
-    content="60 days to the life you already know you should be living. The biological protocol it took me 3 years to figure out. 15 minutes a day. $747 guarantee.">
+  <title>The Double-Entry Protocol · Benoît Malige</title>
+  <meta name="description" content="The Double-Entry Protocol: a personal experiment in identity reconstruction by Benoît Malige. Six modules, a daily writing practice and the Identity Atlas. Self-directed. $247, one-time.">
+  <link rel="canonical" href="https://60days.benoitmalige.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Double-Entry Protocol">
+  <meta property="og:description" content="A personal experiment in identity reconstruction. Six modules, self-directed.">
+  <meta property="og:url" content="https://60days.benoitmalige.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"The Double-Entry Protocol","description":"A personal experiment in identity reconstruction: six self-directed modules, a daily writing practice and the Identity Atlas.","url":"https://60days.benoitmalige.com/","provider":{"@type":"Person","@id":"https://www.benoitmalige.com/#person","name":"Benoit Malige","alternateName":"Benoît Malige","url":"https://www.benoitmalige.com/"},"offers":{"@type":"Offer","price":"247","priceCurrency":"USD","url":"https://thesecondlife.eden.so/the-second-life-double-entry-protocol?checkout=direct"}}</script>
   <style>
-    :root {
-      --bg: #F8F7F4;
-      --bg-soft: #F2F0EB;
-      --bg-elevated: #F2F0EB;
-      --rule: #D8D6D1;
-      --rule-soft: #E4E2DD;
-      --rule-faint: #ECEAE5;
-      --ink: #191919;
-      --ink-mute: #555555;
-      --ink-soft: #777777;
-      --ink-faint: #A8A6A0;
-      --oxblood: #191919;
-      --oxblood-light: #000000;
-      --oxblood-deep: #111111;
-      --oxblood-faint: rgba(0, 0, 0, 0.04);
-      --oxblood-touch: rgba(0, 0, 0, 0.12);
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; background: #F8F7F4; }
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-weight: 400;
-      font-size: 19px;
-      line-height: 1.65;
-      min-height: 100vh;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-    ::selection { background: var(--oxblood); color: var(--bg); }
-    /* ===== STICKY HEADER ===== */
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(248, 247, 244, 0.92);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--rule-soft);
-      padding: 14px 24px;
-    }
-    .header-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-    }
-    .brand {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-weight: 500;
-      font-size: 18px;
-      letter-spacing: 0.01em;
-      color: var(--ink);
-    }
-    .brand em { font-style: normal; font-weight: 400; color: var(--oxblood); }
-    .header-price {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      font-weight: 500;
-    }
-    .header-price .price-val {
-      color: var(--ink);
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 18px;
-      font-weight: 500;
-      text-transform: none;
-      letter-spacing: 0;
-    }
-    .header-cta {
-      background: var(--oxblood);
-      color: var(--bg);
-      padding: 10px 20px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-weight: 500;
-      font-size: 11px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      text-decoration: none;
-      transition: background 0.2s ease;
-      white-space: nowrap;
-      cursor: pointer;
-    }
-    .header-cta:hover { background: var(--oxblood-light); }
-    @media (max-width: 640px) {
-      .header-price .micro { display: none; }
-      .header { padding: 12px 16px; }
-      .header-cta { padding: 9px 14px; font-size: 10px; }
-    }
-    /* ===== LAYOUT ===== */
-    .container { max-width: 680px; margin: 0 auto; padding: 0 28px; }
-    .container-wide { max-width: 980px; margin: 0 auto; padding: 0 28px; }
-    section { padding: 96px 0; }
-    @media (max-width: 640px) { section { padding: 64px 0; } }
-    .eyebrow {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 15px;
-      color: var(--ink-soft);
-      font-weight: 400;
-      margin-bottom: 18px;
-      letter-spacing: 0.01em;
-    }
-    .tracked {
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px;
-      letter-spacing: 0.32em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      font-weight: 500;
-    }
-    .rule { width: 48px; height: 1px; background: var(--oxblood); margin-bottom: 20px; }
-    h1, h2, h3, h4 {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-weight: 500;
-      color: var(--ink);
-      letter-spacing: -0.005em;
-      line-height: 1.1;
-    }
-    /* ===== HERO ===== */
-    .hero { padding: 120px 0 40px; border-bottom: 1px solid var(--rule-soft); }
-    .hero-tag {
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 10px;
-      letter-spacing: 0.4em;
-      text-transform: uppercase;
-      color: var(--oxblood);
-      font-weight: 500;
-      margin-bottom: 48px;
-    }
-    .hero h1 {
-      font-size: clamp(40px, 7vw, 72px);
-      font-weight: 500;
-      margin-bottom: 40px;
-      letter-spacing: -0.015em;
-      line-height: 1.02;
-      color: var(--ink);
-    }
-    .hero h1 .em { font-style: normal; font-weight: 400; color: var(--oxblood); }
-    .hero-promise {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 24px;
-      line-height: 1.45;
-      color: var(--ink-mute);
-      max-width: 580px;
-      margin-bottom: 14px;
-      font-weight: 400;
-    }
-    .hero-promise strong { color: var(--ink); font-style: normal; font-weight: 500; }
-    .hero-stamp {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      color: var(--oxblood);
-      margin-top: 28px;
-      letter-spacing: 0.04em;
-      font-weight: 500;
-    }
-    .btn-primary {
-      background: var(--oxblood);
-      color: var(--bg);
-      padding: 18px 36px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-weight: 500;
-      font-size: 12px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      text-decoration: none;
-      transition: all 0.25s ease;
-      display: inline-block;
-      border: 1px solid var(--oxblood);
-      cursor: pointer;
-    }
-    .btn-primary:hover { background: var(--oxblood-light); border-color: var(--oxblood-light); }
-    /* ===== VIDEO ===== */
-    .video-section { padding: 40px 0 96px; border-bottom: 1px solid var(--rule-soft); }
-    .video-section-head { text-align: center; margin-bottom: 48px; }
-    .video-section-head h2 {
-      font-size: clamp(28px, 4vw, 40px);
-      margin-top: 12px;
-      font-style: normal;
-      font-weight: 500;
-      letter-spacing: -0.012em;
-      line-height: 1.15;
-      max-width: 820px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .video-section-head h2 .em { color: var(--oxblood); font-style: normal; }
-    .video-wrap {
-      aspect-ratio: 16 / 9;
-      background: #0c0c0a;
-      border: 1px solid var(--rule);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-    .video-placeholder {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background-image:
-        linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0.45) 100%),
-        url('https://i.ytimg.com/vi/CiaUcPeIPDo/hqdefault.jpg');
-      background-size: cover;
-      background-position: center;
-      background-color: #1a1815;
-      outline: none;
-      transition: transform 0.4s ease;
-    }
-    .video-placeholder::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(ellipse at center, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.55) 100%);
-      z-index: 1;
-    }
-    .video-placeholder:hover { transform: scale(1.005); }
-    .video-placeholder:focus-visible { outline: 2px solid var(--oxblood); outline-offset: -8px; }
-    .video-wrap:hover .play-icon { background: var(--oxblood-light); }
-    .video-placeholder .play-icon {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      background: var(--oxblood);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      z-index: 2;
-      box-shadow: 0 6px 24px rgba(0,0,0,0.35), 0 0 0 1px rgba(255,255,255,0.08);
-      transition: background 0.25s ease, transform 0.25s ease;
-    }
-    .video-placeholder:hover .play-icon { transform: scale(1.06); }
-    .video-placeholder .play-icon::before {
-      content: '';
-      border-left: 16px solid var(--bg);
-      border-top: 11px solid transparent;
-      border-bottom: 11px solid transparent;
-      margin-left: 4px;
-    }
-    /* ===== SECTION HEADINGS ===== */
-    .section-head { margin-bottom: 56px; }
-    .section-head h2 {
-      font-size: clamp(32px, 4.5vw, 48px);
-      font-weight: 500;
-      margin-top: 8px;
-      letter-spacing: -0.012em;
-      line-height: 1.08;
-    }
-    .section-head h2 .em { font-style: normal; font-weight: 400; color: var(--oxblood); }
-    /* ===== BODY PROSE ===== */
-    .prose { font-size: 20px; line-height: 1.65; color: var(--ink); }
-    .prose p { margin-bottom: 1.4em; }
-    .prose p.tight { margin-bottom: 0.4em; }
-    .prose strong { color: var(--ink); font-weight: 600; }
-    .prose em { font-style: normal; color: var(--oxblood); }
-    .prose .lead {
-      font-size: 26px;
-      line-height: 1.45;
-      color: var(--ink);
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-weight: 400;
-      margin-bottom: 1.6em;
-    }
-    /* ===== FAILED METHODS TABLE ===== */
-    .failed-list { margin: 48px 0; border-top: 1px solid var(--rule); }
-    .failed-row {
-      display: grid;
-      grid-template-columns: 200px 1fr;
-      gap: 40px;
-      padding: 28px 0;
-      border-bottom: 1px solid var(--rule);
-      align-items: baseline;
-    }
-    .failed-method {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 28px;
-      color: var(--ink);
-      font-weight: 500;
-      letter-spacing: -0.01em;
-    }
-    .failed-result {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 18px;
-      color: var(--ink-mute);
-      font-style: normal;
-      line-height: 1.5;
-    }
-    @media (max-width: 640px) {
-      .failed-row { grid-template-columns: 1fr; gap: 6px; padding: 22px 0; }
-      .failed-method { font-size: 24px; }
-    }
-    /* ===== VALUE STACK ===== */
-    .stack-section {
-      background: var(--bg-soft);
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
-    }
-    .stack { margin: 56px 0; border-top: 1px solid var(--rule); }
-    .stack-item {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 32px;
-      padding: 32px 0;
-      border-bottom: 1px solid var(--rule);
-      align-items: start;
-    }
-    .stack-name {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 26px;
-      font-weight: 500;
-      color: var(--ink);
-      margin-bottom: 10px;
-      line-height: 1.2;
-      letter-spacing: -0.01em;
-    }
-    .stack-desc { font-size: 17px; line-height: 1.6; color: var(--ink-mute); }
-    .stack-value {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 19px;
-      color: var(--oxblood);
-      white-space: nowrap;
-      padding-top: 6px;
-    }
-    .stack-total {
-      margin-top: 32px;
-      padding: 32px 0;
-      border-top: 2px solid var(--oxblood);
-      border-bottom: 2px solid var(--oxblood);
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
-    .stack-total-label {
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      font-weight: 500;
-    }
-    .stack-total-value {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 38px;
-      color: var(--ink);
-      font-weight: 500;
-      letter-spacing: -0.01em;
-    }
-    .your-price-box {
-      margin-top: 56px;
-      text-align: center;
-      padding: 56px 32px;
-      border: 1px solid var(--oxblood);
-      background: var(--oxblood-faint);
-      position: relative;
-    }
-    .your-price-box::before {
-      content: '';
-      position: absolute;
-      top: -1px; left: -1px; right: -1px; bottom: -1px;
-      border: 1px solid var(--rule-soft);
-      outline-offset: 6px;
-      pointer-events: none;
-    }
-    .your-price-label {
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 10px;
-      letter-spacing: 0.36em;
-      text-transform: uppercase;
-      color: var(--oxblood);
-      margin-bottom: 20px;
-      font-weight: 500;
-    }
-    .your-price-value {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: clamp(72px, 14vw, 120px);
-      font-weight: 500;
-      color: var(--ink);
-      line-height: 0.95;
-      letter-spacing: -0.025em;
-    }
-    .your-price-note {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      color: var(--ink-mute);
-      margin-top: 18px;
-      font-size: 19px;
-    }
-    .payment-note {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      color: var(--ink-soft);
-      margin-top: 14px;
-      font-size: 15px;
-      letter-spacing: 0.01em;
-    }
-    @media (max-width: 640px) {
-      .stack-item { grid-template-columns: 1fr; gap: 6px; }
-      .stack-value { font-size: 17px; }
-      .stack-total { flex-direction: column; align-items: flex-start; gap: 8px; }
-    }
-    /* ===== GUARANTEE ===== */
-    .guarantee-section { background: var(--bg); position: relative; }
-    .guarantee-head {
-      text-align: center;
-      margin-bottom: 72px;
-      max-width: 580px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .guarantee-head .rule { margin-left: auto; margin-right: auto; }
-    .guarantee-head h2 { font-size: clamp(32px, 4.5vw, 46px); margin-top: 14px; }
-    .guarantee-head h2 .em { color: var(--oxblood); font-style: normal; font-weight: 400; }
-    .guarantee-card {
-      display: grid;
-      grid-template-columns: 320px 1fr;
-      gap: 64px;
-      align-items: center;
-      padding: 72px 0;
-      border-top: 1px solid var(--oxblood);
-      border-bottom: 1px solid var(--oxblood);
-    }
-    .guarantee-number {
-      text-align: center;
-      padding: 32px 0;
-      border-right: 1px solid var(--rule);
-      position: relative;
-    }
-    .guarantee-number .num {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-weight: 400;
-      font-size: 240px;
-      line-height: 0.82;
-      color: var(--oxblood);
-      letter-spacing: -0.06em;
-      display: block;
-    }
-    .guarantee-number .num-label {
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 10px;
-      letter-spacing: 0.4em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      margin-top: 24px;
-      display: block;
-      font-weight: 500;
-    }
-    .guarantee-body h3 {
-      font-size: 36px;
-      font-weight: 500;
-      margin-bottom: 20px;
-      color: var(--ink);
-      letter-spacing: -0.012em;
-      line-height: 1.15;
-    }
-    .guarantee-body h3 .em { font-style: normal; color: var(--oxblood); font-weight: 400; }
-    .guarantee-amount {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 64px;
-      font-weight: 500;
-      color: var(--oxblood);
-      letter-spacing: -0.015em;
-      margin: 24px 0 6px;
-      line-height: 1;
-    }
-    .guarantee-amount-label {
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 10px;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      font-weight: 500;
-      margin-bottom: 32px;
-    }
-    .guarantee-conditions { font-size: 17px; line-height: 1.65; color: var(--ink-mute); }
-    .guarantee-conditions ol { list-style: none; counter-reset: cond; margin-top: 16px; }
-    .guarantee-conditions ol li {
-      counter-increment: cond;
-      padding: 10px 0 10px 44px;
-      position: relative;
-      color: var(--ink);
-    }
-    .guarantee-conditions ol li::before {
-      content: counter(cond, decimal-leading-zero);
-      position: absolute;
-      left: 0;
-      top: 10px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      color: var(--oxblood);
-      font-size: 17px;
-    }
-    .guarantee-note {
-      margin-top: 32px;
-      font-style: normal;
-      color: var(--ink-mute);
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 19px;
-      line-height: 1.5;
-      border-left: 2px solid var(--oxblood);
-      padding-left: 24px;
-    }
-    @media (max-width: 768px) {
-      .guarantee-card { grid-template-columns: 1fr; gap: 48px; padding: 56px 0; }
-      .guarantee-number {
-        border-right: none;
-        border-bottom: 1px solid var(--rule);
-        padding-bottom: 36px;
-      }
-      .guarantee-number .num { font-size: 180px; }
-    }
-    /* ===== TESTIMONIALS ===== */
-    .testimonials-section { background: var(--bg); }
-    .testimonial { padding: 60px 0; border-bottom: 1px solid var(--rule-soft); }
-    .testimonial:last-of-type { border-bottom: none; }
-    .testimonial-meta {
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 10px;
-      letter-spacing: 0.3em;
-      text-transform: uppercase;
-      color: var(--oxblood);
-      font-weight: 500;
-      margin-bottom: 18px;
-    }
-    .testimonial-headline {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 34px;
-      font-weight: 500;
-      color: var(--ink);
-      margin-bottom: 6px;
-      letter-spacing: -0.012em;
-      line-height: 1.15;
-    }
-    .testimonial-sub {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      color: var(--ink-mute);
-      font-size: 19px;
-      margin-bottom: 28px;
-    }
-    .testimonial-pull {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 28px;
-      line-height: 1.35;
-      color: var(--oxblood);
-      margin: 32px 0;
-      font-weight: 400;
-      border-left: 2px solid var(--oxblood);
-      padding-left: 32px;
-    }
-    .testimonial-body p { font-size: 18px; line-height: 1.7; margin-bottom: 16px; color: var(--ink); }
-    .testimonials-cap {
-      text-align: center;
-      margin-top: 72px;
-      padding-top: 56px;
-      border-top: 1px solid var(--rule);
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 28px;
-      color: var(--ink);
-      font-weight: 400;
-      line-height: 1.4;
-    }
-    .testimonials-cap .em { color: var(--oxblood); }
-    @media (max-width: 640px) {
-      .testimonial-pull { font-size: 22px; padding-left: 22px; }
-      .testimonial-headline { font-size: 26px; }
-    }
-    /* ===== MATH ===== */
-    .math-section {
-      background: var(--bg-soft);
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
-    }
-    .math-list { border-top: 1px solid var(--rule); margin-top: 48px; }
-    .math-row {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 40px;
-      padding: 36px 0;
-      border-bottom: 1px solid var(--rule);
-      align-items: baseline;
-    }
-    .math-row-label {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 26px;
-      font-weight: 500;
-      color: var(--ink);
-      letter-spacing: -0.01em;
-    }
-    .math-row-sub {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 17px;
-      color: var(--ink-mute);
-      margin-top: 6px;
-      display: block;
-      font-weight: 400;
-    }
-    .math-row-value {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 32px;
-      color: var(--ink);
-      white-space: nowrap;
-      font-weight: 500;
-      letter-spacing: -0.01em;
-    }
-    .math-protocol-row { padding-top: 44px !important; margin-top: 8px; }
-    .math-protocol-row .math-row-label { color: var(--oxblood); }
-    .math-protocol-row .math-row-value { color: var(--oxblood); font-size: 36px; }
-    .math-conclusion {
-      margin-top: 56px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 26px;
-      line-height: 1.45;
-      color: var(--ink);
-      text-align: center;
-      max-width: 560px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .math-conclusion .em { color: var(--oxblood); font-style: normal; font-weight: 500; }
-    @media (max-width: 640px) {
-      .math-row { grid-template-columns: 1fr; gap: 8px; }
-      .math-row-value { font-size: 26px; }
-    }
-    /* ===== NOT FOR YOU / FOR YOU ===== */
-    .list-section { background: var(--bg); }
-    .section-rule-between { width: 60%; height: 1px; background: var(--rule); margin: 80px auto; }
-    .not-for-list, .for-list { margin: 36px 0; list-style: none; border-top: 1px solid var(--rule-soft); }
-    .not-for-list li, .for-list li {
-      padding: 20px 0 20px 36px;
-      position: relative;
-      font-size: 19px;
-      color: var(--ink);
-      border-bottom: 1px solid var(--rule-soft);
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      line-height: 1.5;
-    }
-    .not-for-list li::before {
-      content: '×';
-      position: absolute;
-      left: 0;
-      top: 18px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 26px;
-      color: var(--ink-faint);
-      font-weight: 300;
-    }
-    .for-list li::before {
-      content: '—';
-      position: absolute;
-      left: 0;
-      top: 20px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      color: var(--oxblood);
-      font-size: 17px;
-    }
-    /* ===== INLINE BUY CTAS ===== */
-    .inline-cta { text-align: center; margin: 72px 0 0; }
-    /* ===== FAQ ===== */
-    .faq-section { background: var(--bg); }
-    .faq-list { border-top: 1px solid var(--rule); }
-    .faq-item { border-bottom: 1px solid var(--rule); }
-    .faq-item summary {
-      padding: 32px 0;
-      cursor: pointer;
-      list-style: none;
-      position: relative;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 24px;
-      font-weight: 500;
-      color: var(--ink);
-      padding-right: 56px;
-      line-height: 1.3;
-      transition: color 0.2s ease;
-      letter-spacing: -0.01em;
-    }
-    .faq-item summary:hover { color: var(--oxblood); }
-    .faq-item summary::-webkit-details-marker { display: none; }
-    .faq-item summary::after {
-      content: '+';
-      position: absolute;
-      right: 0;
-      top: 26px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 36px;
-      font-weight: 300;
-      color: var(--oxblood);
-      transition: transform 0.25s ease;
-      line-height: 1;
-    }
-    .faq-item[open] summary::after { transform: rotate(45deg); }
-    .faq-answer {
-      padding: 0 0 36px;
-      font-size: 18px;
-      line-height: 1.7;
-      color: var(--ink-mute);
-      max-width: 600px;
-    }
-    .faq-answer p { margin-bottom: 14px; }
-    .faq-answer strong { color: var(--ink); font-weight: 600; }
-    /* ===== FINAL CTA ===== */
-    .final-cta {
-      background: var(--bg);
-      padding: 140px 0;
-      text-align: center;
-      border-top: 1px solid var(--rule);
-      scroll-margin-top: 80px;
-    }
-    .final-cta-headline {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: clamp(40px, 7vw, 64px);
-      font-weight: 500;
-      color: var(--ink);
-      line-height: 1.05;
-      letter-spacing: -0.018em;
-      margin-bottom: 36px;
-      max-width: 640px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .final-cta-headline .em { font-style: normal; color: var(--oxblood); font-weight: 400; }
-    .final-cta-sub {
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 22px;
-      color: var(--ink-mute);
-      margin-bottom: 56px;
-      max-width: 520px;
-      margin-left: auto;
-      margin-right: auto;
-      line-height: 1.5;
-    }
-    .final-cta-btn {
-      background: var(--oxblood);
-      color: var(--bg);
-      padding: 24px 56px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-weight: 500;
-      font-size: 13px;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      text-decoration: none;
-      display: inline-block;
-      transition: all 0.25s ease;
-      border: 1px solid var(--oxblood);
-    }
-    .final-cta-btn:hover { background: var(--oxblood-light); border-color: var(--oxblood-light); }
-    .final-cta-guarantee-tag {
-      margin-top: 28px;
-      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-style: normal;
-      font-size: 17px;
-      color: var(--ink-soft);
-    }
-    .final-cta-guarantee-tag .oxblood { color: var(--oxblood); font-weight: 500; font-style: normal; }
-    /* ===== FOOTER ===== */
-    footer { padding: 56px 0 44px; border-top: 1px solid var(--rule-soft); background: var(--bg); }
-    .footer-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 28px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    .footer-brand { font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif; font-style: normal; color: var(--ink-mute); font-size: 16px; }
-    .footer-meta {
-      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 10px;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      font-weight: 500;
-    }
-    /* ===== FADE-IN ON SCROLL ===== */
-    @media (prefers-reduced-motion: no-preference) {
-      .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
-      .fade-up.visible { opacity: 1; transform: translateY(0); }
-    }
-  
-    /* Homepage design language (Geist, monochrome, mono labels) */
-    body { font-size: 16px; line-height: 1.6; letter-spacing: -0.005em; }
-    h1, h2, h3, h4 { font-weight: 500 !important; letter-spacing: -0.03em !important; line-height: 1.1 !important; }
-    h1 { font-size: clamp(32px, 5.2vw, 48px) !important; }
-    h2 { font-size: clamp(26px, 4vw, 36px) !important; }
-    h3 { font-size: clamp(19px, 2.4vw, 22px) !important; }
-    em, i, .em { font-style: normal !important; color: var(--ink-soft); }
-    h1 em, h1 .em, h2 em, h2 .em, h3 em, h3 .em { color: #8a8a8a !important; }
-    ::selection { background: #191919; color: #F8F7F4; }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#F8F7F4;color:#191919;font-family:"Neue Haas Grotesk Text",Geist,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    a{color:inherit;text-decoration:none}
+    h1,h2,h3,p{margin:0;font-family:inherit}
+    ::selection{background:#191919;color:#F8F7F4}
+    .mono{font-family:"Geist Mono",ui-monospace,Menlo,monospace;font-size:10px;line-height:1.5;letter-spacing:.06em;text-transform:uppercase;font-weight:400}
+    .col{max-width:600px;margin:0 auto;padding:0 24px}
+    .marker{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px;margin-bottom:22px}
+    .marker::after{content:"";height:1px;background:currentColor;opacity:.25}
 
-    /* Dark opening, like the homepage */
-    .hero { background: #111111; color: #F2F0EB; border-bottom: 0 !important; }
-    .hero h1 { color: #F2F0EB !important; }
-    .hero h1 em, .hero h1 .em, .hero .em { color: #8a8a8a !important; }
-    .hero p, .hero .hero-promise, .hero .lead { color: #C4C4C4 !important; }
-    .hero .tracked, .hero .eyebrow, .hero .hero-tag { color: #9a9a9a !important; }
-    .hero strong, .hero b { color: #F2F0EB; }
+    /* Dark opening */
+    .dark{background:#111;color:#F2F0EB}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+    nav .home{font-size:15px;font-weight:500;letter-spacing:-.01em}
+    nav .links a{color:#9a9a9a;margin-left:18px}
+    nav .links a:hover{color:#F2F0EB}
+    .intro{padding:48px 0 72px}
+    .intro .marker{color:#9a9a9a}
+    .intro h1{font-size:clamp(30px,5.4vw,44px);line-height:1.08;font-weight:500;letter-spacing:-.03em}
+    .intro .sub{color:#8a8a8a;font-size:clamp(17px,2.4vw,20px);letter-spacing:-.015em;margin-top:10px}
+    .intro .body{margin-top:36px;max-width:52ch}
+    .intro .body p{color:#C4C4C4;font-size:15px;line-height:1.65;margin:0 0 14px}
+    .intro .body p.strong{color:#F2F0EB}
+    .buy{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:34px;border-top:1px solid #333;border-bottom:1px solid #333;padding:14px 0;flex-wrap:wrap}
+    .buy .facts{color:#9a9a9a}
+    .buy a{color:#F2F0EB;border-bottom:1px solid #F2F0EB;padding-bottom:2px;font-size:14px;font-weight:500}
 
-    .eyebrow { font-family: "Geist Mono", ui-monospace, Menlo, monospace !important; font-size: 10px !important; letter-spacing: .06em !important; text-transform: uppercase; color: #777 !important; }
-    .hero .eyebrow { color: #9a9a9a !important; }
-</style>
+    /* Light sections */
+    section.block{padding:64px 0 8px}
+    .block .marker{color:#555}
+    .block h2{font-size:22px;line-height:1.15;font-weight:500;letter-spacing:-.02em;margin-bottom:18px}
+    .prose p{font-size:15px;line-height:1.65;color:#333;margin:0 0 14px}
+    .prose p.lead{font-size:17px;line-height:1.5;color:#191919;letter-spacing:-.01em}
+    .rule{height:1px;background:#D8D6D1;margin:28px 0}
+
+    /* Modules */
+    .modules{border-top:1px solid #191919;margin-top:26px}
+    .mod{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid #D8D6D1}
+    .mod .n{color:#777;padding-top:3px}
+    .mod h3{font-size:16px;font-weight:500;letter-spacing:-.015em;margin:0 0 4px}
+    .mod p{font-size:14px;line-height:1.5;color:#555;margin:0}
+    .mod .lessons{margin-top:8px;color:#777}
+
+    /* Journal diagram */
+    .journal{margin:28px 0 8px;border:1px solid #D8D6D1;background:#fff}
+    .journal .head{display:flex;justify-content:space-between;padding:8px 11px;border-bottom:1px solid #D8D6D1;color:#777}
+    .pages{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;padding:18px 14px 8px}
+    .pg{aspect-ratio:3/4;border:1px solid #D8D6D1;display:flex;align-items:flex-end;justify-content:center;padding-bottom:4px;color:#aaa;font-family:"Geist Mono",monospace;font-size:9px}
+    .pg.f{background:#191919;color:#F2F0EB;border-color:#191919}
+    .pg.b{background:#ECEAE5;color:#555}
+    .journal .legend{display:flex;justify-content:space-between;gap:12px;padding:6px 14px 14px;color:#777;flex-wrap:wrap}
+    .entries{border-top:1px solid #191919;margin-top:22px}
+    .entry{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid #D8D6D1}
+    .entry .when{color:#777;padding-top:3px}
+    .entry h3{font-size:16px;font-weight:500;letter-spacing:-.015em;margin:0 0 4px}
+    .entry p{font-size:14px;line-height:1.55;color:#555;margin:0 0 6px}
+    .figs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+    .figs figure{margin:0}
+    .figs img{width:100%;height:auto;display:block;border:1px solid #D8D6D1}
+    .figs figcaption{margin-top:6px;color:#777}
+    .aside{font-size:15px;line-height:1.6;color:#191919;margin-top:24px;padding-left:14px;border-left:1px solid #191919}
+
+    /* Atlas */
+    .atlas-fig{margin:24px 0 6px}
+    .atlas-fig img{width:100%;height:auto;display:block;border:1px solid #D8D6D1;background:#fff}
+    .atlas-fig figcaption{margin-top:6px;color:#777}
+    .steps{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid #D8D6D1}
+    .steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #D8D6D1;font-size:14px;line-height:1.5;color:#333}
+    .steps li .mono{color:#777;padding-top:3px}
+
+    /* Field notes */
+    .notes{border-top:1px solid #191919;margin-top:26px}
+    .note{padding:22px 0;border-bottom:1px solid #D8D6D1}
+    .note .who{color:#777;margin-bottom:10px}
+    .note p{font-size:15px;line-height:1.65;color:#333;margin:0 0 10px}
+    .note blockquote{margin:0;font-size:15px;line-height:1.65;color:#191919}
+    .note blockquote mark{background:none;color:#191919;font-weight:500}
+
+    /* Access */
+    .access{border-top:1px solid #191919;margin-top:22px}
+    .access ul{list-style:none;margin:0;padding:0}
+    .access li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #D8D6D1;font-size:14px;color:#333}
+    .access li span:last-child{color:#777}
+    .price{display:flex;align-items:baseline;gap:10px;margin:26px 0 18px}
+    .price .amt{font-size:22px;font-weight:500;letter-spacing:-.02em}
+    .price .mono{color:#777}
+    .send{display:flex;justify-content:space-between;align-items:center;background:#191919;color:#F8F7F4;padding:15px 16px;font-size:14px;font-weight:500;min-height:48px}
+    .send:hover{background:#000}
+    .fine{margin-top:12px;color:#777}
+    .faq{margin-top:34px;border-top:1px solid #D8D6D1}
+    .faq details{border-bottom:1px solid #D8D6D1;padding:14px 0}
+    .faq summary{cursor:pointer;font-size:15px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";color:#777;font-weight:400}
+    .faq details[open] summary::after{content:"–"}
+    .faq details p{font-size:14px;line-height:1.6;color:#555;margin:10px 0 0}
+
+    footer{margin-top:72px;border-top:1px solid #D8D6D1;padding:22px 0 44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 18px;color:#555}
+    footer a{margin-right:16px}
+    footer a:hover{color:#191919}
+
+    @media(min-width:900px){
+      .col{max-width:860px}
+      .intro{display:grid;grid-template-columns:190px minmax(0,1fr);gap:52px;padding:64px 0 88px}
+      .twocol{display:grid;grid-template-columns:190px minmax(0,1fr);gap:52px}
+      .block h2{margin-bottom:0}
+    }
+    @media(max-width:560px){
+      .entry{grid-template-columns:1fr;gap:4px}
+      .figs{grid-template-columns:1fr 1fr}
+      .figs figure:last-child{grid-column:1/-1}
+      .pages{grid-template-columns:repeat(10,1fr);gap:3px;padding:14px 10px 6px}
+      nav .links a{margin-left:12px}
+    }
+  </style>
 </head>
-<body style="background-color: #F8F7F4; color: #191919; min-height: 100vh; margin: 0;">
-  <!-- ===== HERO ===== -->
-  <section class="hero">
-    <div class="container">
-      <div class="hero-tag">A note from Benoit</div>
-      <h1>
-        60 days to the <span class="em">life you already know</span> you should be living.
-      </h1>
-      <p class="hero-promise">
-        The biological protocol it took me <strong>3 years</strong> to figure out. 15 minutes a day. Backed in writing.
-      </p>
-    </div>
-  </section>
-  <!-- ===== DAY 1 WIN ===== -->
-  <section style="background: var(--bg-soft); border-bottom: 1px solid var(--rule-soft);">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">Day 1</div>
-        <h2>You sign your <span class="em">Second Life Contract</span>.</h2>
-      </div>
-      <div class="prose">
-        <p class="lead">You write what you're committing to over the next 60 days. I countersign. You print it.</p>
-        <p>The pattern of "almost being" breaks the moment you sign your name to something specific.</p>
-        <p>Most people have never made a real commitment to themselves. <strong>This is where that changes.</strong></p>
-        <p class="tight">Day 1, you've already done something you never did before.</p>
-        <p>That's not preparation. <strong>That's the work itself.</strong> The next 59 days compound what you started.</p>
-      </div>
-    </div>
-  </section>
-  <!-- ===== WHO THIS IS FOR ===== -->
-  <section>
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">Who this is for</div>
-        <h2>You can name your patterns better than your <span class="em">therapist</span>.</h2>
-      </div>
-      <div class="prose">
-        <p class="lead">You can explain yourself better than almost anyone you know. You still wake up in a life that's smaller than the one you can see.</p>
-        <p>That gap is the most expensive thing you own.</p>
-        <p>You're not confused. You know what you want. You can name every pattern running you, in detail, on command. You've read the books. Done the journaling. Had the insights.</p>
-        <p>And you still wake up doing the same thing you did yesterday.</p>
-        <p><strong>This isn't a discipline problem.</strong> You have plenty of discipline. You've built things that prove it.</p>
-        <p>It's that understanding and becoming run on two different systems. One runs on information. The other runs on repetition, emotion, and evidence. You've been feeding the first and starving the second.</p>
-      </div>
-    </div>
-  </section>
-  <!-- ===== WHY NOTHING HAS WORKED ===== -->
-  <section style="border-top: 1px solid var(--rule-soft);">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">Why nothing has worked</div>
-        <h2><span class="em">Awareness</span> doesn't change behavior.</h2>
-      </div>
-      <div class="prose">
-        <p>That's the part nobody told you.</p>
-        <div class="failed-list">
-          <div class="failed-row">
-            <div class="failed-method">Therapy</div>
-            <div class="failed-result">Gave you language for your patterns. You still ran them.</div>
-          </div>
-          <div class="failed-row">
-            <div class="failed-method">Books</div>
-            <div class="failed-result">Gave you frameworks. You forgot them in three weeks.</div>
-          </div>
-          <div class="failed-row">
-            <div class="failed-method">Journaling</div>
-            <div class="failed-result">Gave you reflection. Your life looked the same.</div>
-          </div>
-          <div class="failed-row">
-            <div class="failed-method">Coaching</div>
-            <div class="failed-result">Gave you accountability. You quit before it stuck.</div>
-          </div>
-        </div>
-        <p>Your patterns don't live in the thinking part of your brain. They live in the filter that decides what you notice — <em>before</em> you think about it.</p>
-        <p>You've been feeding your conscious mind information for years. Your identity hasn't moved an inch.</p>
-        <p><strong>You don't need more awareness. You need a mechanism that updates what your brain treats as true.</strong></p>
-        <p>That's what the Double Entry Protocol does.</p>
-      </div>
-    </div>
-  </section>
-  <!-- ===== HANDLE THE OBJECTION (moved before Value Stack per Fladlien) ===== -->
-  <section style="background: var(--bg); border-top: 1px solid var(--rule-soft);">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">Before you keep scrolling</div>
-        <h2>What you're <span class="em">actually</span> worried about.</h2>
-      </div>
-      <div class="prose">
-        <p class="lead">You've bought things before. You've started programs. You've meant to follow through.</p>
-        <p>You're worried this will be another one.</p>
-        <p class="tight"><strong>Two things make this different.</strong></p>
-        <p><strong>The Contract.</strong> By the end of Day 1, you've written by hand what you're committing to. I countersign. You print it. Most people have never made a real, specific, witnessed commitment to themselves. The act changes the math.</p>
-        <p><strong>The Implementation Reviews.</strong> Every month, you show up live. You say what you've moved. You say what's blocked. We work it through. The pattern of buying and quietly quitting doesn't work here. You're not anonymous.</p>
-        <p>Both are part of what you get. <strong>Here's what else is inside.</strong></p>
-      </div>
-    </div>
-  </section>
-  <!-- ===== VALUE STACK ===== -->
-  <section class="stack-section">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">What you get</div>
-        <h2>The complete <span class="em">framework</span>. Lifetime access.</h2>
-      </div>
-      <div class="stack">
-        <div class="stack-item">
-          <div>
-            <div class="stack-name">The Double Entry Protocol</div>
-            <div class="stack-desc">A daily 15-minute writing practice built on the neuroscience of identity formation. Embodied simulation, predictive coding, memory reconsolidation. The same mechanisms your brain uses to form every belief about itself. The only difference: now you're the author. <strong>Replaces years of therapy that gave you language without change.</strong></div>
-          </div>
-          <div class="stack-value">$1,997 value</div>
-        </div>
-        <div class="stack-item">
-          <div>
-            <div class="stack-name">The Identity Atlas</div>
-            <div class="stack-desc">Your AI conversation history, read as data. Timestamped. Analyzed. The record of what you actually said. Not a story you tell yourself. 90 days in, you run it again and see exactly what shifted in your own language. <strong>Replaces guessing about who you've been. The receipts are in your own words.</strong></div>
-          </div>
-          <div class="stack-value">$497 value</div>
-        </div>
-        <div class="stack-item">
-          <div>
-            <div class="stack-name">The Contract</div>
-            <div class="stack-desc">Signed by your future self. Signed by your present self. Witnessed by me, personally. Timestamped and returned. Most people have never made a real commitment to themselves. This is where that changes. <strong>Replaces every promise to yourself you've quietly broken.</strong></div>
-          </div>
-          <div class="stack-value">$297 value</div>
-        </div>
-        <div class="stack-item">
-          <div>
-            <div class="stack-name">Six Full Modules</div>
-            <div class="stack-desc">The Graduation. The Direction. The Four Mechanisms. Every prompt written. Every step mapped. The same framework I run with founders on my advisory board for $10,000+. <strong>Replaces the $10,000 advisory engagement and the books you didn't finish.</strong></div>
-          </div>
-          <div class="stack-value">$997 value</div>
-        </div>
-        <div class="stack-item">
-          <div>
-            <div class="stack-name">Lifetime Access &amp; Updates</div>
-            <div class="stack-desc">You buy once. You keep it forever. Every update I ever make — yours, no extra cost. No subscription, no expiring access. <strong>Replaces every subscription that expires and every course that disappears.</strong></div>
-          </div>
-          <div class="stack-value">Priceless</div>
-        </div>
-        <div class="stack-total">
-          <div class="stack-total-label">Total value</div>
-          <div class="stack-total-value">$3,788</div>
-        </div>
-      </div>
-      <div class="your-price-box">
-        <div class="your-price-label">Your price</div>
-        <div class="your-price-value">$247</div>
-        <div class="your-price-note">One time. Yours forever.</div>
-      </div>
-    </div>
-  </section>
-  <!-- ===== GUARANTEE ===== -->
-  <section class="guarantee-section">
-    <div class="container-wide">
-      <div class="guarantee-head">
-        <div class="rule"></div>
-        <div class="eyebrow">The Bet</div>
-        <h2>Most guarantees are insurance. <span class="em">This one's a wager.</span></h2>
-      </div>
-      <div class="guarantee-card">
-        <div class="guarantee-number">
-          <span class="num">60</span>
-          <span class="num-label">Days · The Window</span>
-        </div>
-        <div class="guarantee-body">
-          <h3>Do the work. <span class="em">If it doesn't fire, I pay you to walk away.</span></h3>
-          <div class="guarantee-amount">$747</div>
-          <div class="guarantee-amount-label">Refund + my $500 on top</div>
-          <div class="guarantee-conditions">
-            <p>Here's how it works. Do all five things in 60 days:</p>
-            <ol>
-              <li>Sign the Contract within your first 7 days.</li>
-              <li>Complete all six modules.</li>
-              <li>Submit your daily Double Entry writing for at least 50 of the 60 days.</li>
-              <li>Attend two Implementation Reviews live.</li>
-              <li>Send me your day-60 reflection.</li>
-            </ol>
-            <p class="guarantee-note">If you've done all five and your old self would still recognize you, I refund the $247 and send you $500 of my own money on top. I'd only make this offer because the work works. The conditions exist because the Protocol only fires when you actually run it.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ===== IMPLEMENTATION REVIEW (bridge: why the guarantee holds) ===== -->
-  <section style="background: var(--bg); border-top: 1px solid var(--rule-soft);">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">Why the guarantee holds</div>
-        <h2>Why I'm willing to <span class="em">bet $747</span>.</h2>
-      </div>
-      <div class="prose">
-        <p class="tight">Most courses give you information and disappear.</p>
-        <p>That's not what this is.</p>
-        <p>Every month, I host a live Implementation Review for Protocol members.</p>
-        <p>You bring the move you've been avoiding. We work through what's blocking it, what the next step actually looks like, and how to take it before the next call.</p>
-        <p class="tight">Because the problem was never that you didn't understand yourself.</p>
-        <p><strong>The problem was that understanding never became movement.</strong></p>
-        <p class="tight">The Protocol gives you the mechanism.</p>
-        <p>The Implementation Reviews make sure you use it.</p>
-        <p>That's why I'm willing to put my own money behind the guarantee.</p>
-      </div>
-      <div class="inline-cta">
-        <a href="#enter" class="btn-primary js-scroll-enter">Enter — $247</a>
-      </div>
-    </div>
-  </section>
-  <!-- ===== TESTIMONIALS ===== -->
-  <section class="testimonials-section">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">What actually happens</div>
-        <h2>They had the <span class="em">same gap</span> you have.</h2>
-      </div>
-      <div class="testimonial">
-        <div class="testimonial-meta">Greg N. · Online Coach</div>
-        <div class="testimonial-headline">Nine to twelve months of avoidance.</div>
-        <div class="testimonial-sub">Five weeks in the Protocol. All three moves done.</div>
-        <div class="testimonial-body">
-          <p>He'd been sitting on three moves he knew he had to make. Speak to his business partner. Launch his community. Show up on YouTube the way he'd been planning to for years.</p>
-          <div class="testimonial-pull">"The partnership conversation happened. The community launched — people are paying to be in it. I'm posting as myself, finally."</div>
-          <p>Now he makes a better living doing the work that's actually his.</p>
-        </div>
-      </div>
-      <div class="testimonial">
-        <div class="testimonial-meta">Mitch T. · 7-Figure Entrepreneur</div>
-        <div class="testimonial-headline">One exercise on a Tuesday.</div>
-        <div class="testimonial-sub">A business conversation Friday that unlocked revenue.</div>
-        <div class="testimonial-body">
-          <p>Mitch runs a seven-figure company. He did the hate exercise on a Tuesday. By Friday he'd had a business conversation he'd been avoiding for months.</p>
-          <div class="testimonial-pull">"It unlocked revenue I couldn't reach while I was still hiding from it. The exercise paid for the Protocol many times over in one week."</div>
-        </div>
-      </div>
-      <div class="testimonial">
-        <div class="testimonial-meta">Vivienne G. · Mentor &amp; Energy Reader</div>
-        <div class="testimonial-headline">Years of meditation and visualization.</div>
-        <div class="testimonial-sub">One month in, the synchronicities were happening too fast to track.</div>
-        <div class="testimonial-body">
-          <p>She creates massive shifts for her clients. Couldn't move her own blocks.</p>
-          <div class="testimonial-pull">"I streamlined my business. Sharpened my focus. Committed fully to work I'd been circling for years."</div>
-        </div>
-      </div>
-      <div class="testimonial">
-        <div class="testimonial-meta">Amber R. · Career Coach, France</div>
-        <div class="testimonial-headline">Self-sabotage in real time.</div>
-        <div class="testimonial-body">
-          <div class="testimonial-pull">"The biggest thing was seeing my own self-sabotage patterns clearly. Almost in real time. Once you see them, you can't unsee them. It forces you to get honest about what you actually want."</div>
-        </div>
-      </div>
-      <div class="testimonials-cap">
-        None of them lacked clarity.<br>
-        <span class="em">They lacked a mechanism.</span>
-      </div>
-    </div>
-  </section>
-  <!-- ===== MATH ===== -->
-  <section class="math-section">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">The math</div>
-        <h2>What it costs to <span class="em">keep waiting</span>.</h2>
-      </div>
-      <div class="math-list">
-        <div class="math-row">
-          <div>
-            <div class="math-row-label">Two years of talk therapy</div>
-            <span class="math-row-sub">You'll know yourself better. You'll still wake up the same.</span>
-          </div>
-          <div class="math-row-value">$6,000 – $10,000</div>
-        </div>
-        <div class="math-row">
-          <div>
-            <div class="math-row-label">One year of misaligned income</div>
-            <span class="math-row-sub">What staying in a career that isn't yours costs you. Every year.</span>
-          </div>
-          <div class="math-row-value">$20,000 – $100,000</div>
-        </div>
-        <div class="math-row">
-          <div>
-            <div class="math-row-label">One decade running someone else's script</div>
-            <span class="math-row-sub">Time you can't get back. A body that aged in the wrong life.</span>
-          </div>
-          <div class="math-row-value">Incalculable</div>
-        </div>
-        <div class="math-row math-protocol-row">
-          <div>
-            <div class="math-row-label">The Protocol</div>
-            <span class="math-row-sub">Once. Forever. 60-day, $747-backed.</span>
-          </div>
-          <div class="math-row-value">$247</div>
-        </div>
-      </div>
-      <div class="math-conclusion">
-        If you can spend $247 to delete the version of you that's been losing you tens of thousands a year — <span class="em">you do it.</span>
-      </div>
-      <div class="math-conclusion" style="margin-top: 24px; font-size: 22px; color: var(--ink-mute);">
-        Unless one of these is true.
-      </div>
-    </div>
-  </section>
-  <!-- ===== NOT FOR YOU / FOR YOU ===== -->
-  <section class="list-section">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">Honesty</div>
-        <h2>Don't buy this <span class="em">if any of these are true</span>.</h2>
-      </div>
-      <ul class="not-for-list">
-        <li>You're collecting transformation tools instead of finishing them.</li>
-        <li>You want a hack you can do on a Saturday.</li>
-        <li>You're hoping a course will do the work without you.</li>
-        <li>You'd rather read about change than go through it.</li>
-        <li>You don't recognize the gap between what you know and what you do.</li>
-      </ul>
-      <div class="prose" style="margin-top: 32px;">
-        <p>If any of those describe you, close the page. The Protocol won't help you, and you'll resent me for the $247.</p>
-      </div>
-      <div class="section-rule-between"></div>
+<body>
+
+<div class="dark">
+  <div class="col">
+    <nav><a class="home" href="https://www.benoitmalige.com/">Benoît Malige</a><div class="links mono"><a href="#modules">Modules</a><a href="#practice">Practice</a><a href="#access">Access</a></div></nav>
+    <header class="intro">
+      <div><div class="marker mono"><span>01</span></div></div>
       <div>
-        <div class="eyebrow">This is for you if</div>
+        <h1>The Double-Entry Protocol</h1>
+        <p class="sub">A personal experiment in identity reconstruction.</p>
+        <div class="body">
+          <p>For years, I became increasingly proficient at understanding my own behavior while remaining remarkably incapable of changing it.</p>
+          <p>I could articulate my patterns, trace their origins and explain why I was doing something while actively watching myself do it.</p>
+          <p>At some point, I became more interested in resolving that contradiction than understanding it.</p>
+          <p class="strong">The Double-Entry Protocol emerged from that investigation.</p>
+          <p>It is a practice I developed for myself, refined through experimentation, and eventually organized into six modules so that others could explore it independently.</p>
+        </div>
+        <div class="buy">
+          <span class="facts mono">Six modules · Self-directed · $247 one-time</span>
+          <a href="https://thesecondlife.eden.so/the-second-life-double-entry-protocol?checkout=direct">Access the Protocol ↗</a>
+        </div>
       </div>
-      <ul class="for-list">
-        <li>You're done looking in the mirror angry at the gap between who you know you are and how you actually live.</li>
-        <li>You're done writing the same realization in your notes app for the fourth year in a row.</li>
-        <li>You're done having the same conversation with the same friend about the same thing that hasn't moved in two years.</li>
-        <li>You're done knowing exactly what to do and watching yourself not do it.</li>
-        <li>You're done buying things that explain you to yourself instead of moving you.</li>
-      </ul>
-    </div>
-  </section>
-  <!-- ===== FAQ ===== -->
-  <section class="faq-section">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">Before you decide</div>
-        <h2>The questions that <span class="em">usually close the tab</span>.</h2>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>How long is the daily practice?</summary>
-          <div class="faq-answer">
-            <p>Fifteen minutes of writing. Plus a few minutes of evidence logging across the day. Less than what most people spend scrolling before bed.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>What if I miss days?</summary>
-          <div class="faq-answer">
-            <p>Same as missing a day at the gym. You pick it up the next morning. The 60-day guarantee allows for up to 10 missed days out of 60.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>How is this different from journaling or visualization?</summary>
-          <div class="faq-answer">
-            <p>Most writing records the past. Visualization pictures a future you never act on, so your brain files it as a daydream and moves on.</p>
-            <p>The Protocol writes the future version of you, makes you act as that person today, and logs the real evidence that this version is already showing up. The mechanism is bottom-up — body and behavior first. The identity follows.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>How long until I see changes?</summary>
-          <div class="faq-answer">
-            <p>Most people take their biggest action within 14 days. Real movement usually shows up after the first three modules — before they even reach the daily Protocol itself.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>I've already done years of personal development. Will this work?</summary>
-          <div class="faq-answer">
-            <p>This is built for that exact person. Everything you've done before was top-down — mindset, beliefs, affirmations. The Protocol works bottom-up. Different mechanism. Different result.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>What if I haven't used AI long enough to have a useful archive?</summary>
-          <div class="faq-answer">
-            <p>The Atlas works best with six or more months of AI usage. Below that, the Protocol runs perfectly on its own. Run the Atlas later, when you have the data.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>Why $247?</summary>
-          <div class="faq-answer">
-            <p>Commitment is an action with a cost attached. Free transformation products transform no one.</p>
-            <p>$247 is the smallest amount that makes you take it seriously and the largest amount that doesn't filter out the people who need it most.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>Can I do this alongside therapy?</summary>
-          <div class="faq-answer">
-            <p>Yes. Most people do. Many stop needing therapy sooner than they expected.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>What if I buy it and don't do the work?</summary>
-          <div class="faq-answer">
-            <p>Then you don't get the result, and the $747 guarantee doesn't apply. The guarantee covers people who run the practice. It doesn't cover intention.</p>
-          </div>
-        </details>
-        <details class="faq-item">
-          <summary>What's the catch on the $500 guarantee?</summary>
-          <div class="faq-answer">
-            <p>No catch. You do the five things — Contract, modules, 50+ days of writing, two live Implementation Reviews, day-60 reflection — and submit them to me at day 60. I review what you send. If the work didn't fire, I send you $747.</p>
-            <p>I'm betting against my own product because I've watched it work. If you do the work and it doesn't fire, that's on me.</p>
-          </div>
-        </details>
-      </div>
-    </div>
-  </section>
-  <!-- ===== URGENCY REFRAME (FOURTH WALL) ===== -->
-  <section style="background: var(--bg-soft); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);">
-    <div class="container">
-      <div class="section-head">
-        <div class="rule"></div>
-        <div class="eyebrow">The urgency</div>
-        <h2>This is where the page is supposed to <span class="em">invent a deadline.</span></h2>
-      </div>
+    </header>
+  </div>
+</div>
+
+<main class="col">
+
+  <section class="block twocol" id="modules">
+    <div><div class="marker mono"><span>02</span></div><h2>What I put together</h2></div>
+    <div>
       <div class="prose">
-        <p class="tight">A timer. A "spots are filling up." A bonus that disappears at midnight.</p>
-        <p>I won't.</p>
-        <p>You already know what the urgency is. One more day in this version of your life is one more day closer to the deathbed where the regret arrives.</p>
-        <p><strong>That's the only clock that matters. It's been running the whole time.</strong></p>
-        <p>If that doesn't move you, no countdown will.</p>
+        <p class="lead">The first part of the work is concerned with understanding what you've inherited, what you've constructed, and what you actually want to become.</p>
+        <p>The second is concerned with implementation.</p>
+        <p>I've included the reasoning behind the practice, the exercises I developed along the way, and the daily writing protocol that emerged from them. Most of it is on video, filmed with a plain blank journal so you can see exactly how it's done.</p>
+        <p>There are six modules. I would recommend going through them in order.</p>
+      </div>
+      <div class="modules">
+        <div class="mod"><span class="n mono">01</span><div><h3>Before we start</h3><p>A short welcome, and a first written commitment to the person you intend to become.</p><div class="lessons mono">Welcome · The Contract</div></div></div>
+        <div class="mod"><span class="n mono">02</span><div><h3>Let's get things straight</h3><p>Where your identity comes from and how it can be changed. Then two exercises for an honest look at what you're leaving behind.</p><div class="lessons mono">Some context before we start · Understanding where your identity comes from, and how to change it · Hate List + Worst Day Ever</div></div></div>
+        <div class="mod"><span class="n mono">03</span><div><h3>Now we dream</h3><p>The opposite exercise: a detailed account of your best day, written vividly enough to pull from.</p><div class="lessons mono">The Best Day Ever</div></div></div>
+        <div class="mod"><span class="n mono">04</span><div><h3>The Double Entry Protocol</h3><p>Why linear time is the wrong model for change, how I redesigned it, and the daily practice itself, step by step, with diagrams and a warning about what to expect.</p><div class="lessons mono">Killing the Illusion of Linear Time · The Architected Time · How To · See it laid out · A Warning</div></div></div>
+        <div class="mod"><span class="n mono">05</span><div><h3>Welcome to the Second Life</h3><p>A closing session. From here, the practice is yours.</p><div class="lessons mono">Welcome home</div></div></div>
+        <div class="mod"><span class="n mono">06</span><div><h3>The Identity Atlas</h3><p>A method for reading your own conversations with AI as data, in three steps with downloadable guides.</p><div class="lessons mono">Let's duplicate your brain · Export your data · Identity &amp; personality analysis · Linguistic analysis</div></div></div>
       </div>
     </div>
   </section>
-  <!-- ===== FINAL CTA ===== -->
-  <section class="final-cta" id="enter">
-    <div class="container">
-      <h2 class="final-cta-headline">
-        The first life was handed to you.<br>
-        The second one <span class="em">starts here.</span>
-      </h2>
-      <p class="final-cta-sub">You already know which version of you buys this. You already know which version closes the tab. The decision was made before you started reading.</p>
-      <a href="https://thesecondlife.eden.so/the-second-life-double-entry-protocol?checkout=direct" target="_blank" rel="noopener" class="final-cta-btn">Enter The Second Life — $247</a>
-      <div class="final-cta-guarantee-tag">60-day · <span class="oxblood">$747-backed</span> · zero risk</div>
+
+  <section class="block twocol" id="practice">
+    <div><div class="marker mono"><span>03</span></div><h2>The daily practice</h2></div>
+    <div>
+      <div class="prose">
+        <p class="lead">One journal, written from both ends.</p>
+        <p>Each day you write two pages from the front and two from the back. In a 100-page journal, day one is pages 1, 2, 100 and 99. Day two is 3, 4, 98 and 97. The present and the future work toward each other until they meet in the middle.</p>
+      </div>
+
+      <figure class="journal" aria-label="Diagram of a journal written from both ends">
+        <div class="head mono"><span>Day 1</span><span>Front → ← Back</span></div>
+        <div class="pages">
+          <div class="pg f">1</div><div class="pg f">2</div><div class="pg">3</div><div class="pg">4</div><div class="pg">·</div><div class="pg">·</div><div class="pg">97</div><div class="pg">98</div><div class="pg b">99</div><div class="pg b">100</div>
+        </div>
+        <div class="legend mono"><span>■ Architect + Evidence</span><span>■ Action plan + Ideas</span></div>
+      </figure>
+
+      <div class="entries">
+        <div class="entry"><span class="when mono">Morning · front</span><div><h3>The Architect</h3><p>You pick a day in the future, a week, a month or a year away, and write it as if you're living it. What happened. When and where you are, described as vividly as you can. The numbers, specifically. And how all of it feels, because that is what your body records as a memory.</p></div></div>
+        <div class="entry"><span class="when mono">Morning · back</span><div><h3>The Action</h3><p>Turn the journal over. Write the three actions the person you just described would take today. Achievable ones, so they get done. Then re-read the Architect page, close your eyes, and spend five to fifteen minutes in that day. Whatever ideas come out of it go on the facing page before you lose them.</p></div></div>
+        <div class="entry"><span class="when mono">All day · front</span><div><h3>The Evidence</h3><p>Next to the Architect page, you log anything that suggests things are moving: a call you didn't expect, a comment, an opening. Written as it happens.</p></div></div>
+        <div class="entry"><span class="when mono">Night</span><div><h3>The Night</h3><p>Before sleep, you read the evidence back. It is one of the last things you review, which is how the belief that things are changing actually gets built.</p></div></div>
+      </div>
+
+      <div class="figs">
+        <figure><img src="https://public.eden.so/workspaces/331d79ea-1a0b-4251-9ac6-09d3656dbeec/notes/972637bc-0e81-48fa-82c8-22dc451328d6/media/1795123283846-acfc2e05c713ea0f-depseq1front.png" alt="Morning: the front of the journal, Architect page written, Evidence page waiting" loading="lazy" width="2040" height="1356"><figcaption class="mono">Morning · front</figcaption></figure>
+        <figure><img src="https://public.eden.so/workspaces/331d79ea-1a0b-4251-9ac6-09d3656dbeec/notes/972637bc-0e81-48fa-82c8-22dc451328d6/media/1795123286900-a4ee3d73b8277992-depseq2back.png" alt="The back of the journal: Action plan, then Ideas" loading="lazy" width="2040" height="1356"><figcaption class="mono">Flipped · back</figcaption></figure>
+        <figure><img src="https://public.eden.so/workspaces/331d79ea-1a0b-4251-9ac6-09d3656dbeec/notes/972637bc-0e81-48fa-82c8-22dc451328d6/media/1795123290341-e14896569b7f155f-depseq3frontevidence.png" alt="Back to the front during the day: the Evidence page fills in" loading="lazy" width="2040" height="1356"><figcaption class="mono">All day · evidence</figcaption></figure>
+      </div>
+
+      <p class="aside">The writing itself takes approximately fifteen minutes. The more interesting part happens during the remaining twenty-three hours and forty-five minutes.</p>
     </div>
   </section>
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-brand">The Second Life · Benoit Malige</div>
-      <div class="footer-meta">© 2026 · All rights reserved</div>
+
+  <section class="block twocol" id="atlas">
+    <div><div class="marker mono"><span>04</span></div><h2>The Identity Atlas</h2></div>
+    <div>
+      <div class="prose">
+        <p class="lead">I've also included a method for examining your historical conversations with artificial intelligence.</p>
+        <p>If you've been using these tools for a considerable amount of time, you've inadvertently accumulated a rather interesting record of your own thinking.</p>
+        <p>The Atlas allows you to examine that record and, over time, observe changes in the language you use to describe yourself and your life.</p>
+        <p>I ran it on my own archive: 3,848 conversations over 39 months. One thing it showed was that what I said I wanted and what I actually pursued were two different things. Memory edits the story. The record doesn't.</p>
+      </div>
+      <figure class="atlas-fig">
+        <img src="https://public.eden.so/workspaces/331d79ea-1a0b-4251-9ac6-09d3656dbeec/notes/7ffc9816-654a-45ac-9e3c-3b38d42fccd4/media/1795123427686-1c9ca88ab6e97131-img7.jpeg" alt="From my own Atlas: how often topics appeared in my conversations, year by year" loading="lazy" width="1200" height="800">
+        <figcaption class="mono">From my own Atlas · topic lifecycle across three years</figcaption>
+      </figure>
+      <ol class="steps">
+        <li><span class="mono">01</span><span>Export your conversation history.</span></li>
+        <li><span class="mono">02</span><span>Run the identity and personality analysis.</span></li>
+        <li><span class="mono">03</span><span>Run the linguistic analysis, and run it again later to see what changed.</span></li>
+      </ol>
+      <div class="prose" style="margin-top:14px"><p>It works best with six months or more of AI use. With less, the Protocol runs perfectly well on its own and the Atlas can wait until you have the data.</p></div>
     </div>
+  </section>
+
+  <section class="block twocol">
+    <div><div class="marker mono"><span>05</span></div><h2>Why sixty days?</h2></div>
+    <div class="prose">
+      <p class="lead">Some of the most interesting changes have been reported within the first few days of implementing the Protocol.</p>
+      <p>Sixty days is the observation period I recommend. It gives you sufficient time to experiment, make adjustments and examine whether the changes you're experiencing are sustained.</p>
+      <p>It is a recommended period of practice, not a waiting period before anything happens.</p>
+      <p>The practice is relatively simple. The quality and consistency of its implementation matter considerably more than its duration.</p>
+    </div>
+  </section>
+
+  <section class="block twocol">
+    <div><div class="marker mono"><span>06</span></div><h2>Other people's experiments</h2></div>
+    <div>
+      <div class="prose"><p>I originally developed this practice for myself. What I've found particularly interesting since making it available is how differently it manifests in other people's lives.</p></div>
+      <div class="notes">
+        <div class="note">
+          <div class="who mono">Greg N. · Online coach</div>
+          <p>He'd been sitting on three moves he knew he had to make for nine to twelve months: speak to his business partner, launch his community, show up on YouTube the way he'd been planning to for years. Five weeks into the Protocol:</p>
+          <blockquote>"<mark>The partnership conversation happened.</mark> The community launched — people are paying to be in it. I'm posting as myself, finally."</blockquote>
+        </div>
+        <div class="note">
+          <div class="who mono">Mitch T. · Entrepreneur, seven-figure company</div>
+          <p>He did the Hate List exercise on a Tuesday. By Friday he'd had a business conversation he'd been avoiding for months.</p>
+          <blockquote>"It unlocked revenue I couldn't reach while I was still hiding from it. <mark>The exercise paid for the Protocol many times over in one week.</mark>"</blockquote>
+        </div>
+        <div class="note">
+          <div class="who mono">Vivienne G. · Mentor &amp; energy reader</div>
+          <p>Years of meditation and visualization. One month into the Protocol:</p>
+          <blockquote>"I streamlined my business. Sharpened my focus. <mark>Committed fully to work I'd been circling for years.</mark>"</blockquote>
+        </div>
+        <div class="note">
+          <div class="who mono">Amber R. · Career coach, France</div>
+          <blockquote>"The biggest thing was <mark>seeing my own self-sabotage patterns clearly. Almost in real time.</mark> Once you see them, you can't unsee them. It forces you to get honest about what you actually want."</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block twocol" id="access">
+    <div><div class="marker mono"><span>07</span></div><h2>Access</h2></div>
+    <div>
+      <div class="prose"><p class="lead">All six modules, the exercises, the daily writing framework, the Identity Atlas and subsequent updates.</p><p>Work through it independently, at your own pace.</p></div>
+      <div class="access">
+        <ul>
+          <li><span>Six modules, mostly on video</span><span class="mono">Lifetime</span></li>
+          <li><span>The exercises: Hate List, Worst Day Ever, Best Day Ever</span><span class="mono">Included</span></li>
+          <li><span>The daily writing framework, with diagrams</span><span class="mono">Included</span></li>
+          <li><span>The Identity Atlas and its three guides</span><span class="mono">Included</span></li>
+          <li><span>Future updates</span><span class="mono">Included</span></li>
+        </ul>
+      </div>
+      <div class="price"><span class="amt">$247</span><span class="mono">One-time purchase</span></div>
+      <a class="send" href="https://thesecondlife.eden.so/the-second-life-double-entry-protocol?checkout=direct">Access the Double-Entry Protocol <span aria-hidden="true">→</span></a>
+      <p class="fine mono">All you need is a blank notebook and fifteen minutes a day.</p>
+
+      <div class="faq">
+        <details><summary>How long does it take each day?</summary><p>About fifteen minutes of writing in the morning, plus a few moments logging evidence during the day and reading it back at night.</p></details>
+        <details><summary>What if I miss a day?</summary><p>You pick it up the next morning. Consistency matters more than a perfect streak.</p></details>
+        <details><summary>How is this different from journaling?</summary><p>Most writing records the past. This writes a specific future day, turns it into three actions today, and keeps a record of the evidence that it's already showing up.</p></details>
+        <details><summary>Do I need to have used AI for a long time?</summary><p>Only for the Identity Atlas, which works best with six months or more of conversations. The rest of the Protocol doesn't depend on it.</p></details>
+        <details><summary>Is there anything live, or access to you?</summary><p>No. The Protocol is complete and self-directed. If you'd like to work with me directly, that is a separate arrangement: <a href="https://me.benoitmalige.com/advisory/" style="border-bottom:1px solid #D8D6D1">Private Advisory</a>.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="mono">
+    <div><a href="https://www.benoitmalige.com/">Home</a><a href="https://www.benoitmalige.com/about">About</a><a href="https://me.benoitmalige.com/library">Library</a></div>
+    <div><a href="https://gap.benoitmalige.com/">The 15-minute video</a></div>
   </footer>
-  <script>
-    // ===== ENTER BUTTON SCROLL (works inside iframes like Beehiiv) =====
-    document.addEventListener('DOMContentLoaded', function () {
-      var enterLinks = document.querySelectorAll('a[href="#enter"]');
-      enterLinks.forEach(function (link) {
-        link.addEventListener('click', function (e) {
-          e.preventDefault();
-          var target = document.getElementById('enter');
-          if (!target) return;
-          // 1. Try native scrollIntoView (works in direct file view + most iframes).
-          try {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          } catch (err) {
-            target.scrollIntoView();
-          }
-          // 2. If we're inside an iframe (Beehiiv embed), tell the parent to scroll.
-          if (window.self !== window.top) {
-            try {
-              window.parent.postMessage({ type: 'scrollToAnchor', anchorId: 'enter' }, '*');
-            } catch (err) {}
-            // 3. Fallback: scroll the iframe's own viewport to the target.
-            try {
-              var rect = target.getBoundingClientRect();
-              var scrollTop = (window.pageYOffset || document.documentElement.scrollTop) + rect.top;
-              window.scrollTo({ top: scrollTop, behavior: 'smooth' });
-            } catch (err) {}
-          }
-        });
-      });
-    });
-    // ===== VSL CLICK-TO-PLAY SWAP =====
-    function loadVSL(e) {
-      if (e) e.preventDefault();
-      var wrap = document.getElementById('vslWrap');
-      if (!wrap) return;
-      var iframe = document.createElement('iframe');
-      iframe.src = 'https://www.youtube.com/embed/CiaUcPeIPDo?autoplay=1&rel=0&modestbranding=1&playsinline=1';
-      iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
-      iframe.setAttribute('allowfullscreen', '');
-      iframe.setAttribute('loading', 'lazy');
-      iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-      iframe.title = 'The Protocol — the mechanism';
-      wrap.innerHTML = '';
-      wrap.appendChild(iframe);
-    }
-    // Keyboard accessibility for the VSL placeholder
-    document.addEventListener('DOMContentLoaded', function () {
-      var ph = document.querySelector('#vslWrap .video-placeholder');
-      if (ph) {
-        ph.addEventListener('keydown', function (ev) {
-          if (ev.key === 'Enter' || ev.key === ' ') {
-            ev.preventDefault();
-            loadVSL(ev);
-          }
-        });
-      }
-    });
-    // ===== FADE-IN ON SCROLL =====
-    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
-    const observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, observerOptions);
-    document.querySelectorAll('section').forEach(function (el) {
-      el.classList.add('fade-up');
-      observer.observe(el);
-    });
-  </script>
+</main>
 </body>
 </html>
