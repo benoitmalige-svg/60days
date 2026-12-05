@@ -16,32 +16,32 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
     rel="stylesheet">
   <style>
     :root {
-      --bg: #f5efe2;
-      --bg-soft: #ebe3d3;
-      --bg-elevated: #efe7d6;
-      --rule: #d4c9b5;
-      --rule-soft: #e2d8c5;
-      --rule-faint: #ebe3d3;
-      --ink: #15110d;
-      --ink-mute: #5f574d;
-      --ink-soft: #8a8175;
-      --ink-faint: #b0a896;
-      --oxblood: #5c1a1f;
-      --oxblood-light: #732430;
-      --oxblood-deep: #3d0e12;
-      --oxblood-faint: rgba(92, 26, 31, 0.06);
-      --oxblood-touch: rgba(92, 26, 31, 0.18);
+      --bg: #F8F7F4;
+      --bg-soft: #F2F0EB;
+      --bg-elevated: #F2F0EB;
+      --rule: #D8D6D1;
+      --rule-soft: #E4E2DD;
+      --rule-faint: #ECEAE5;
+      --ink: #191919;
+      --ink-mute: #555555;
+      --ink-soft: #777777;
+      --ink-faint: #A8A6A0;
+      --oxblood: #191919;
+      --oxblood-light: #000000;
+      --oxblood-deep: #111111;
+      --oxblood-faint: rgba(0, 0, 0, 0.04);
+      --oxblood-touch: rgba(0, 0, 0, 0.12);
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; background: #f5efe2; }
+    html { scroll-behavior: smooth; background: #F8F7F4; }
     body {
       background: var(--bg);
       color: var(--ink);
-      font-family: 'Crimson Pro', Georgia, 'Times New Roman', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-weight: 400;
       font-size: 19px;
       line-height: 1.65;
@@ -55,7 +55,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(245, 239, 226, 0.92);
+      background: rgba(248, 247, 244, 0.92);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--rule-soft);
@@ -70,18 +70,18 @@
       gap: 16px;
     }
     .brand {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-weight: 500;
       font-size: 18px;
       letter-spacing: 0.01em;
       color: var(--ink);
     }
-    .brand em { font-style: italic; font-weight: 400; color: var(--oxblood); }
+    .brand em { font-style: normal; font-weight: 400; color: var(--oxblood); }
     .header-price {
       display: flex;
       align-items: center;
       gap: 18px;
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 11px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
@@ -90,7 +90,7 @@
     }
     .header-price .price-val {
       color: var(--ink);
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 18px;
       font-weight: 500;
       text-transform: none;
@@ -100,7 +100,7 @@
       background: var(--oxblood);
       color: var(--bg);
       padding: 10px 20px;
-      font-family: 'Inter', sans-serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-weight: 500;
       font-size: 11px;
       letter-spacing: 0.14em;
@@ -122,8 +122,8 @@
     section { padding: 96px 0; }
     @media (max-width: 640px) { section { padding: 64px 0; } }
     .eyebrow {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 15px;
       color: var(--ink-soft);
       font-weight: 400;
@@ -131,7 +131,7 @@
       letter-spacing: 0.01em;
     }
     .tracked {
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 11px;
       letter-spacing: 0.32em;
       text-transform: uppercase;
@@ -140,7 +140,7 @@
     }
     .rule { width: 48px; height: 1px; background: var(--oxblood); margin-bottom: 20px; }
     h1, h2, h3, h4 {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-weight: 500;
       color: var(--ink);
       letter-spacing: -0.005em;
@@ -149,7 +149,7 @@
     /* ===== HERO ===== */
     .hero { padding: 120px 0 40px; border-bottom: 1px solid var(--rule-soft); }
     .hero-tag {
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 10px;
       letter-spacing: 0.4em;
       text-transform: uppercase;
@@ -165,10 +165,10 @@
       line-height: 1.02;
       color: var(--ink);
     }
-    .hero h1 .em { font-style: italic; font-weight: 400; color: var(--oxblood); }
+    .hero h1 .em { font-style: normal; font-weight: 400; color: var(--oxblood); }
     .hero-promise {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 24px;
       line-height: 1.45;
       color: var(--ink-mute);
@@ -178,7 +178,7 @@
     }
     .hero-promise strong { color: var(--ink); font-style: normal; font-weight: 500; }
     .hero-stamp {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 16px;
       color: var(--oxblood);
       margin-top: 28px;
@@ -189,7 +189,7 @@
       background: var(--oxblood);
       color: var(--bg);
       padding: 18px 36px;
-      font-family: 'Inter', sans-serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-weight: 500;
       font-size: 12px;
       letter-spacing: 0.16em;
@@ -215,7 +215,7 @@
       margin-left: auto;
       margin-right: auto;
     }
-    .video-section-head h2 .em { color: var(--oxblood); font-style: italic; }
+    .video-section-head h2 .em { color: var(--oxblood); font-style: normal; }
     .video-wrap {
       aspect-ratio: 16 / 9;
       background: #0c0c0a;
@@ -285,19 +285,19 @@
       letter-spacing: -0.012em;
       line-height: 1.08;
     }
-    .section-head h2 .em { font-style: italic; font-weight: 400; color: var(--oxblood); }
+    .section-head h2 .em { font-style: normal; font-weight: 400; color: var(--oxblood); }
     /* ===== BODY PROSE ===== */
     .prose { font-size: 20px; line-height: 1.65; color: var(--ink); }
     .prose p { margin-bottom: 1.4em; }
     .prose p.tight { margin-bottom: 0.4em; }
     .prose strong { color: var(--ink); font-weight: 600; }
-    .prose em { font-style: italic; color: var(--oxblood); }
+    .prose em { font-style: normal; color: var(--oxblood); }
     .prose .lead {
       font-size: 26px;
       line-height: 1.45;
       color: var(--ink);
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-weight: 400;
       margin-bottom: 1.6em;
     }
@@ -312,17 +312,17 @@
       align-items: baseline;
     }
     .failed-method {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 28px;
       color: var(--ink);
       font-weight: 500;
       letter-spacing: -0.01em;
     }
     .failed-result {
-      font-family: 'Crimson Pro', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 18px;
       color: var(--ink-mute);
-      font-style: italic;
+      font-style: normal;
       line-height: 1.5;
     }
     @media (max-width: 640px) {
@@ -345,7 +345,7 @@
       align-items: start;
     }
     .stack-name {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 26px;
       font-weight: 500;
       color: var(--ink);
@@ -355,8 +355,8 @@
     }
     .stack-desc { font-size: 17px; line-height: 1.6; color: var(--ink-mute); }
     .stack-value {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 19px;
       color: var(--oxblood);
       white-space: nowrap;
@@ -372,7 +372,7 @@
       align-items: baseline;
     }
     .stack-total-label {
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 11px;
       letter-spacing: 0.24em;
       text-transform: uppercase;
@@ -380,7 +380,7 @@
       font-weight: 500;
     }
     .stack-total-value {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 38px;
       color: var(--ink);
       font-weight: 500;
@@ -403,7 +403,7 @@
       pointer-events: none;
     }
     .your-price-label {
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 10px;
       letter-spacing: 0.36em;
       text-transform: uppercase;
@@ -412,7 +412,7 @@
       font-weight: 500;
     }
     .your-price-value {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: clamp(72px, 14vw, 120px);
       font-weight: 500;
       color: var(--ink);
@@ -420,15 +420,15 @@
       letter-spacing: -0.025em;
     }
     .your-price-note {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       color: var(--ink-mute);
       margin-top: 18px;
       font-size: 19px;
     }
     .payment-note {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       color: var(--ink-soft);
       margin-top: 14px;
       font-size: 15px;
@@ -450,7 +450,7 @@
     }
     .guarantee-head .rule { margin-left: auto; margin-right: auto; }
     .guarantee-head h2 { font-size: clamp(32px, 4.5vw, 46px); margin-top: 14px; }
-    .guarantee-head h2 .em { color: var(--oxblood); font-style: italic; font-weight: 400; }
+    .guarantee-head h2 .em { color: var(--oxblood); font-style: normal; font-weight: 400; }
     .guarantee-card {
       display: grid;
       grid-template-columns: 320px 1fr;
@@ -467,7 +467,7 @@
       position: relative;
     }
     .guarantee-number .num {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-weight: 400;
       font-size: 240px;
       line-height: 0.82;
@@ -476,7 +476,7 @@
       display: block;
     }
     .guarantee-number .num-label {
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 10px;
       letter-spacing: 0.4em;
       text-transform: uppercase;
@@ -493,9 +493,9 @@
       letter-spacing: -0.012em;
       line-height: 1.15;
     }
-    .guarantee-body h3 .em { font-style: italic; color: var(--oxblood); font-weight: 400; }
+    .guarantee-body h3 .em { font-style: normal; color: var(--oxblood); font-weight: 400; }
     .guarantee-amount {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 64px;
       font-weight: 500;
       color: var(--oxblood);
@@ -504,7 +504,7 @@
       line-height: 1;
     }
     .guarantee-amount-label {
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 10px;
       letter-spacing: 0.28em;
       text-transform: uppercase;
@@ -525,16 +525,16 @@
       position: absolute;
       left: 0;
       top: 10px;
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       color: var(--oxblood);
       font-size: 17px;
     }
     .guarantee-note {
       margin-top: 32px;
-      font-style: italic;
+      font-style: normal;
       color: var(--ink-mute);
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 19px;
       line-height: 1.5;
       border-left: 2px solid var(--oxblood);
@@ -554,7 +554,7 @@
     .testimonial { padding: 60px 0; border-bottom: 1px solid var(--rule-soft); }
     .testimonial:last-of-type { border-bottom: none; }
     .testimonial-meta {
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 10px;
       letter-spacing: 0.3em;
       text-transform: uppercase;
@@ -563,7 +563,7 @@
       margin-bottom: 18px;
     }
     .testimonial-headline {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 34px;
       font-weight: 500;
       color: var(--ink);
@@ -572,15 +572,15 @@
       line-height: 1.15;
     }
     .testimonial-sub {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       color: var(--ink-mute);
       font-size: 19px;
       margin-bottom: 28px;
     }
     .testimonial-pull {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 28px;
       line-height: 1.35;
       color: var(--oxblood);
@@ -595,8 +595,8 @@
       margin-top: 72px;
       padding-top: 56px;
       border-top: 1px solid var(--rule);
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 28px;
       color: var(--ink);
       font-weight: 400;
@@ -623,15 +623,15 @@
       align-items: baseline;
     }
     .math-row-label {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 26px;
       font-weight: 500;
       color: var(--ink);
       letter-spacing: -0.01em;
     }
     .math-row-sub {
-      font-family: 'Crimson Pro', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 17px;
       color: var(--ink-mute);
       margin-top: 6px;
@@ -639,7 +639,7 @@
       font-weight: 400;
     }
     .math-row-value {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 32px;
       color: var(--ink);
       white-space: nowrap;
@@ -651,8 +651,8 @@
     .math-protocol-row .math-row-value { color: var(--oxblood); font-size: 36px; }
     .math-conclusion {
       margin-top: 56px;
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 26px;
       line-height: 1.45;
       color: var(--ink);
@@ -676,7 +676,7 @@
       font-size: 19px;
       color: var(--ink);
       border-bottom: 1px solid var(--rule-soft);
-      font-family: 'Crimson Pro', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       line-height: 1.5;
     }
     .not-for-list li::before {
@@ -684,7 +684,7 @@
       position: absolute;
       left: 0;
       top: 18px;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 26px;
       color: var(--ink-faint);
       font-weight: 300;
@@ -694,7 +694,7 @@
       position: absolute;
       left: 0;
       top: 20px;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       color: var(--oxblood);
       font-size: 17px;
     }
@@ -709,7 +709,7 @@
       cursor: pointer;
       list-style: none;
       position: relative;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 24px;
       font-weight: 500;
       color: var(--ink);
@@ -725,7 +725,7 @@
       position: absolute;
       right: 0;
       top: 26px;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 36px;
       font-weight: 300;
       color: var(--oxblood);
@@ -751,7 +751,7 @@
       scroll-margin-top: 80px;
     }
     .final-cta-headline {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: clamp(40px, 7vw, 64px);
       font-weight: 500;
       color: var(--ink);
@@ -762,10 +762,10 @@
       margin-left: auto;
       margin-right: auto;
     }
-    .final-cta-headline .em { font-style: italic; color: var(--oxblood); font-weight: 400; }
+    .final-cta-headline .em { font-style: normal; color: var(--oxblood); font-weight: 400; }
     .final-cta-sub {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 22px;
       color: var(--ink-mute);
       margin-bottom: 56px;
@@ -778,7 +778,7 @@
       background: var(--oxblood);
       color: var(--bg);
       padding: 24px 56px;
-      font-family: 'Inter', sans-serif;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-weight: 500;
       font-size: 13px;
       letter-spacing: 0.22em;
@@ -791,8 +791,8 @@
     .final-cta-btn:hover { background: var(--oxblood-light); border-color: var(--oxblood-light); }
     .final-cta-guarantee-tag {
       margin-top: 28px;
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
+      font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-style: normal;
       font-size: 17px;
       color: var(--ink-soft);
     }
@@ -809,9 +809,9 @@
       flex-wrap: wrap;
       gap: 16px;
     }
-    .footer-brand { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--ink-mute); font-size: 16px; }
+    .footer-brand { font-family: "Neue Haas Grotesk Text", Geist, "Helvetica Neue", Helvetica, Arial, sans-serif; font-style: normal; color: var(--ink-mute); font-size: 16px; }
     .footer-meta {
-      font-family: 'Inter', sans-serif;
+      font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 10px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
@@ -823,9 +823,30 @@
       .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
       .fade-up.visible { opacity: 1; transform: translateY(0); }
     }
-  </style>
+  
+    /* Homepage design language (Geist, monochrome, mono labels) */
+    body { font-size: 16px; line-height: 1.6; letter-spacing: -0.005em; }
+    h1, h2, h3, h4 { font-weight: 500 !important; letter-spacing: -0.03em !important; line-height: 1.1 !important; }
+    h1 { font-size: clamp(32px, 5.2vw, 48px) !important; }
+    h2 { font-size: clamp(26px, 4vw, 36px) !important; }
+    h3 { font-size: clamp(19px, 2.4vw, 22px) !important; }
+    em, i, .em { font-style: normal !important; color: var(--ink-soft); }
+    h1 em, h1 .em, h2 em, h2 .em, h3 em, h3 .em { color: #8a8a8a !important; }
+    ::selection { background: #191919; color: #F8F7F4; }
+
+    /* Dark opening, like the homepage */
+    .hero { background: #111111; color: #F2F0EB; border-bottom: 0 !important; }
+    .hero h1 { color: #F2F0EB !important; }
+    .hero h1 em, .hero h1 .em, .hero .em { color: #8a8a8a !important; }
+    .hero p, .hero .hero-promise, .hero .lead { color: #C4C4C4 !important; }
+    .hero .tracked, .hero .eyebrow, .hero .hero-tag { color: #9a9a9a !important; }
+    .hero strong, .hero b { color: #F2F0EB; }
+
+    .eyebrow { font-family: "Geist Mono", ui-monospace, Menlo, monospace !important; font-size: 10px !important; letter-spacing: .06em !important; text-transform: uppercase; color: #777 !important; }
+    .hero .eyebrow { color: #9a9a9a !important; }
+</style>
 </head>
-<body style="background-color: #f5efe2; color: #15110d; min-height: 100vh; margin: 0; font-family: Georgia, 'Times New Roman', serif;">
+<body style="background-color: #F8F7F4; color: #191919; min-height: 100vh; margin: 0;">
   <!-- ===== HERO ===== -->
   <section class="hero">
     <div class="container">
