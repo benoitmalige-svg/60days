@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "https://thesecondlife.eden.so/protocol/", "permanent": false },
+    { "source": "/index.html", "destination": "https://thesecondlife.eden.so/protocol/", "permanent": false }
+  ]
+}
